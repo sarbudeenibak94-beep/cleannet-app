@@ -1,0 +1,5 @@
+{
+  "name": "CleanNet: Ad Blocker & Privacy Shield",
+  "description": "A web dashboard simulating a dual-mode ad-blocking and privacy protection app. It combines a simulated system-level protection dashboard with a private browser view and detailed statistics, giving users a clean, fast, and private web experience.",
+  "requestFramePermissions": []
+}
