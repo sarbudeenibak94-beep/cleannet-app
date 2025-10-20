@@ -36,7 +36,7 @@ const SIMULATED_APPS: AppInfo[] = [
 
 type Theme = 'light' | 'dark';
 
-const API_URL = 'http://localhost:3001/api';
+const API_URL = 'https://cleannet-backend.onrender.com';
 
 export interface AppContextType {
   theme: Theme;
